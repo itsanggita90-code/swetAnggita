@@ -1,0 +1,24 @@
+*{box-sizing:border-box}:root{--bg:#09070a;--pink:#f04d9b;--text:#fff;--muted:#b9aeb8}
+html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 28%,#321629 0%,#120b12 35%,var(--bg) 72%);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+.topbar{height:78px;padding:0 22px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #33202e;background:#0b080c;position:sticky;top:0;z-index:5}
+.brand{font-size:clamp(16px,4vw,23px);font-weight:800;letter-spacing:1.3px;color:white;text-decoration:none;white-space:nowrap}.brand span,h1 span{color:var(--pink)}
+.menu-toggle{border:1px solid #743451;background:#24121e;color:white;border-radius:18px;font-size:27px;width:62px;height:58px;cursor:pointer}
+.menu{display:none;position:absolute;right:18px;top:70px;background:#1b111a;border:1px solid #63304a;border-radius:14px;padding:12px;min-width:220px}.menu.open{display:grid}.menu a{padding:12px;color:white;text-decoration:none;border-bottom:1px solid #34222f}
+.hero{text-align:center;padding:92px 22px 75px;min-height:570px;display:flex;flex-direction:column;align-items:center;justify-content:center}.eyebrow{font-weight:800;letter-spacing:4px;color:var(--pink);font-size:clamp(13px,3.5vw,19px)}
+h1{font-size:clamp(40px,9vw,62px);line-height:1.35;letter-spacing:1px;margin:24px 0}.hero-copy{font-size:clamp(17px,4vw,24px);color:#e8dce5}
+.age-pill{margin-top:22px;border:1px solid #85415f;border-radius:40px;padding:17px 25px;color:#f2dce8;font-size:15px}
+.section{padding:28px 22px 42px;max-width:900px;margin:auto}h2{font-size:clamp(25px,6vw,34px);margin:0 0 12px}h3{margin:12px 0 6px}.muted{color:var(--muted);line-height:1.55}
+.media-card,.profile-box{background:#171017;border:1px solid #382333;border-radius:22px;padding:12px;overflow:hidden}.featured-video{display:block;width:100%;max-height:520px;aspect-ratio:9/16;object-fit:cover;background:#080608;border-radius:15px}
+.profile-box{display:flex;gap:16px;align-items:center}.profile-photo{width:112px;height:125px;flex-shrink:0;object-fit:cover;border-radius:14px;border:1px solid #694057}.pink-text{color:#ff83bd;line-height:1.5}
+.thumb-row{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:18px 0}.thumb{height:100px;width:100%;object-fit:cover;border-radius:12px;border:1px solid #58334a}
+.primary-btn,.outline-btn{display:block;text-align:center;text-decoration:none;border:0;border-radius:30px;padding:16px 18px;font-weight:800;cursor:pointer;width:100%;font-size:15px}.primary-btn{background:var(--pink);color:#160a11}.outline-btn{border:1px solid #a34870;color:#ff9bc8;background:transparent;margin-top:18px}
+.vip-preview{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.preview-tile{height:145px;border-radius:16px;background:linear-gradient(135deg,#513046,#21131f);display:grid;place-content:center;text-align:center;font-size:28px}.preview-tile small{font-size:11px;letter-spacing:2px;color:#ffd0e5}
+.benefits{padding-left:22px;color:#e8dce5;line-height:2}.login-form{display:grid;gap:15px;margin-top:20px}.login-form label{display:grid;gap:8px;color:#f5dce9}
+input{width:100%;padding:15px;border-radius:12px;border:1px solid #694057;background:#160f16;color:white;font-size:16px}
+.proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}.proof-grid div{aspect-ratio:1;background:#30202d;border:1px solid #58334a;border-radius:12px;display:grid;place-items:center;color:#e6b4cc;font-size:11px}
+footer{text-align:center;color:#927b8a;padding:30px 15px;border-top:1px solid #30202b;font-size:12px;letter-spacing:1px}
+@media(min-width:650px){.hero{min-height:620px}.section{padding-top:40px;padding-bottom:50px}}
+
+.preview-card{position:relative;display:block;height:190px;overflow:hidden;border-radius:16px;border:1px solid #75405d;background:#21131f;text-decoration:none}
+.preview-card img{width:100%;height:100%;object-fit:cover;filter:blur(9px) brightness(.72);transform:scale(1.08)}
+.lock-label{position:absolute;inset:auto 8px 12px;text-align:center;color:#fff;background:#170d16d9;border:1px solid #a64d78;border-radius:22px;padding:10px 7px;font-size:12px;font-weight:800;letter-spacing:1px}
