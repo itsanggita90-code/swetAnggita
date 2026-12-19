@@ -17,7 +17,7 @@ loginForm.addEventListener('submit',event=>{
     loginMessage.className='login-success';
     loginForm.reset();
   }else{
-    loginMessage.textContent='Username atau password salah. Gunakan akun demo yang tersedia.';
+    loginMessage.textContent='Maaf, mungkin Anda belum terdaftar. Coba hubungi admin 😉';
     loginMessage.className='login-error';
   }
 });
