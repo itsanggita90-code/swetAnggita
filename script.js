@@ -2,7 +2,7 @@ const toggle=document.getElementById('menuToggle');const menu=document.getElemen
 toggle.addEventListener('click',()=>{const opened=menu.classList.toggle('open');toggle.setAttribute('aria-expanded',String(opened));});
 menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{menu.classList.remove('open');toggle.setAttribute('aria-expanded','false');}));
 
-const demoAccount={username:'demo',password:'demo123'};
+const demoAccount={username:'Nama anda',password:''};
 const loginForm=document.getElementById('loginForm');
 const loginMessage=document.getElementById('loginMessage');
 
